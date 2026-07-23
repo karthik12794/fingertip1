@@ -1,0 +1,6 @@
+{
+  "name": "FingerTip",
+  "description": "A Smart Way to Book Trusted Home Services with luxury intro, interactive map, real-time tracking, and multi-role dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
